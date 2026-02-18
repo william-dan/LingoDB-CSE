@@ -1,0 +1,1 @@
+{"columns":[{"distinct_values":4,"name":"b1","type":{"base":"int","nullable":true,"props":[64]}},{"distinct_values":4,"name":"b2","type":{"base":"int","nullable":true,"props":[64]}}],"indices":[{"columns":["b1"],"name":"pk_hash","type":0}],"num_rows":4,"pkey":["b1"],"rawSql":""}

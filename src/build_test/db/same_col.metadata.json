@@ -1,0 +1,1 @@
+{"columns":[{"name":"a","type":{"base":"int","nullable":true,"props":[64]}},{"name":"b","type":{"base":"int","nullable":true,"props":[64]}},{"name":"a","type":{"base":"int","nullable":true,"props":[64]}},{"name":"b","type":{"base":"int","nullable":true,"props":[64]}}],"indices":[],"num_rows":18446744073709551615,"pkey":[],"rawSql":""}
